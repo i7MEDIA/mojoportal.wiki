@@ -14,4 +14,4 @@ First you need web hosting of some kind, so have a look at our [Hosting Requirem
 
 Extract the contents of the .zip file and you will have a number of files and folders. You can ignore the legacyscripts folder as that is only there for upgrading very old versions of mojoportal, it is not needed for a new installation.
 
-The wwwroot folder corresponds to the root of your web site, upload the contents of the wwwroot folder (not the folder itself) to the web root folder at your hosting provider. See Uploading Files to a Hosted Server for more details and tips.
+The wwwroot folder corresponds to the root of your web site, upload the contents of the wwwroot folder (not the folder itself) to the web root folder at your hosting provider. See [Uploading mojoPortal Files](/joeaudette/mojoportal/wiki/Uploading-mojoPortal-Files) for more details and tips.
