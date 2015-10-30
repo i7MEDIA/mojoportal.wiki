@@ -82,18 +82,18 @@ Modules inherit the view permissions of the page they are on, unless overridden.
 
 There are a number of settings that grant special permissions to user-defined roles. These can be found under Administration > Site Settings > Security > Permissions:
 
-    **Roles that can create root level pages** - Users in these roles can create pages that will appear as part of the site main menu.
-    **Roles that can browse and upload files** - See Allowing Users to Upload and Browse Files for more information.
-    **Roles that can browse and upload but only in a user specific folder** - See Allowing Users to Upload and Browse Files for more information.
-    **Roles that can delete files using the file browser in the editor** - See Allowing Users to Upload and Browse Files for more information.
-    **Roles that can manage skins** - Users in these roles can update and manage site/user/page skins.
-    **Roles that can edit content and style templates** - Users in these roles can maintain the site's list of content templates and style templates.
-    **Roles NOT allowed to edit feature settings** - By default, users with edit access to a feature are also granted access to change that feature's settings. Users in these roles will not be able to change settings even if they can edit a feature.
-    **Roles that can lookup users** - Users in these roles can look up users and view user email addresses. This is used in a particular lookup user dialog box used in some features, notably the Web Store feature.
-    **Roles that can create users** - Users in these roles can create new users, but do not have permission to manage users after they are created.
-    **Roles that can manage users** - Users in these roles can fully manage users, except for users in the Administrators role, and they cannot edit user roles unless they are also in the Role Managers role.
-    **Roles that can view the member list page** - Users in these roles can view the member list page. By default, users in the Authenticated Users role are allowed to view the member list, so this provides a method to hide the member list from signed in users.
-    **Roles that can use the My Page feature** - Users in these roles can use the My Page feature, if My Page is enabled. By default, users in the All Users role are allowed to use My Page, so this provides a method to prevent use of My Page except by users in certain roles.
+* **Roles that can create root level pages** - Users in these roles can create pages that will appear as part of the site main menu.
+* **Roles that can browse and upload files** - See Allowing Users to Upload and Browse Files for more information.
+* **Roles that can browse and upload but only in a user specific folder** - See Allowing Users to Upload and Browse Files for more information.
+* **Roles that can delete files using the file browser in the editor** - See Allowing Users to Upload and Browse Files for more information.
+* **Roles that can manage skins** - Users in these roles can update and manage site/user/page skins.
+* **Roles that can edit content and style templates** - Users in these roles can maintain the site's list of content templates and style templates.
+* **Roles NOT allowed to edit feature settings** - By default, users with edit access to a feature are also granted access to change that feature's settings. Users in these roles will not be able to change settings even if they can edit a feature.
+* **Roles that can lookup users** - Users in these roles can look up users and view user email addresses. This is used in a particular lookup user dialog box used in some features, notably the Web Store feature.
+* **Roles that can create users** - Users in these roles can create new users, but do not have permission to manage users after they are created.
+* **Roles that can manage users** - Users in these roles can fully manage users, except for users in the Administrators role, and they cannot edit user roles unless they are also in the Role Managers role.
+* **Roles that can view the member list page** - Users in these roles can view the member list page. By default, users in the Authenticated Users role are allowed to view the member list, so this provides a method to hide the member list from signed in users.
+* **Roles that can use the My Page feature** - Users in these roles can use the My Page feature, if My Page is enabled. By default, users in the All Users role are allowed to use My Page, so this provides a method to prevent use of My Page except by users in certain roles.
 
 ###Managing User Roles
 
