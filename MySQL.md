@@ -2,15 +2,15 @@ The terms of the GPL license preclude me from distributing a version of mojoPort
 
 What this means is that if you want to use MySQL with mojoPortal, you should:
 
-1. download the MS SQL release files and the MySQL Data Layer for mojoPortal from our codeplex download page and extract the zip files on your local machine.
+1. download the MS SQL release files and the MySQL Data Layer for mojoPortal from our [download page](/joeaudette/mojoportal/releases) and extract the zip files on your local machine.
 1. Then you should copy the dlls from the MySql data layer download into the /bin folder of the MS SQL files overwriting any files by the same name.
 1. You should also copy the contents of the Setup folder in the MySql Data Layer package into the /Setup folder beneath your site.
 
 Note that the instructions on this page are for using the pre-compiled deployment files, if you are working with the source code see setting the data layer reference in Visual Studio.
-Setting up your MySQL database
 
+###Setting up your MySQL database
 
-I assume you have MySQL 4.0.20 or newer installed. It may work with older versions but I have not tested it.
+You must have MySQL 4.0.20 or newer installed. It may work with older versions but I have not tested it. The latest version is always recommended for optimum security.
 
 Create a database and a user with full permission to the database. Enter the connection string in the web.config then navigate to yoursiteroot/Setup/Default.aspx Your connection string will be something like this:
 
@@ -23,7 +23,7 @@ make sure your /etc/mysql/my.conf file does not have the "skip-networking" featu
 
 If you have any difficulties please post messages in the forums and I will try to respond as soon as possible.
 
-Additional Resources:
+### Additional Resources
 
 You can download MySQL for Linux or Windows here:
 http://www.mysql.com/products/database/mysql/community_edition.html
