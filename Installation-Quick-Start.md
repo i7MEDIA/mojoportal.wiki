@@ -37,3 +37,7 @@ If the setup page indicates problems with file permissions, then you need to loo
 ###Security Exception Errors
 
 If you get any errors that say security exception, it probably means your hosting provider is enforcing a Medium Trust security policy. mojoPortal can be configured to work in Medium Trust by following [additional steps discussed here](/joeaudette/mojoportal/wiki/Medium-Trust-Environments).
+
+###Signing Into Your New Site
+
+Once setup completes you will be able to sign into your new site using admin@admin.com and the password admin. The next thing you should do is go to the MyAccount page and change the password and change the email address to your own email address. After doing that you should sign out and then sign in again using your real email address and new password. You should also consider your [password encryption options](/joeaudette/mojoportal/wiki/Securing-mojoPortal).
