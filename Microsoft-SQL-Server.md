@@ -1,6 +1,6 @@
 Create a database and a SQL user and give it dbo permission to the database. Enter the connection string in the web.config then navigate to yoursiteroot/Setup/Default.aspx
 
-Supports MS SQL 2005/2008 and SqlAzure
+Supports Microsoft SQL Server 2005/2008 and SqlAzure
 
 It is recommended that you configure your SQL server for Mixed Mode Authentication and use a SQL user rather than a Windows user for your connection string.
 
