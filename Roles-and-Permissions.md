@@ -11,8 +11,9 @@ Users in this role can do anything in the site regardless of other permission se
 * Create users outside of site registration. By default only Administrators can do this, but other roles can be designated using the "Roles that can manage users" setting in Site Settings, Security, Permissions (see below).
 * Change site security settings like authentication settings, LDAP, password format, etc.
 
-_**Note: To specify this role within the web.config or other configuration files, use "Admins".**_
-_**Content Administrators**_
+_Note: To specify this role within the web.config or other configuration files, use "Admins"._
+
+###Content Administrators
 
 Users in this role can view and edit any page in the site, regardless of permission settings on that page. The only exceptions are pages that have Administrators as the only role selected. In other words, if you explicitly set a page's view/edit permission to Administrators only (no other roles selected), then members of Content Administrators cannot edit/view it either. In general you never need to check the box for Content Administrators in view and edit permissions, since they have these permissions intrinsically, and users in this role should not need to be in other roles. Special permissions granted by this role:
 
@@ -29,7 +30,7 @@ Users in this role can manage and send newsletters.
 
 Users in this role can create and delete roles (except the protected system roles) and can add or remove users from any roles, except Administrators.
 
-_**Note: To specify this role within the web.config or other configuration files, use "Role Admins".**_
+_Note: To specify this role within the web.config or other configuration files, use "Role Admins"._
 
 ###All Users
 
