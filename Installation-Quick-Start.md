@@ -15,3 +15,7 @@ First you need web hosting of some kind, so have a look at our [Hosting Requirem
 Extract the contents of the .zip file and you will have a number of files and folders. You can ignore the legacyscripts folder as that is only there for upgrading very old versions of mojoportal, it is not needed for a new installation.
 
 The wwwroot folder corresponds to the root of your web site, upload the contents of the wwwroot folder (not the folder itself) to the web root folder at your hosting provider. See [Uploading mojoPortal Files](/joeaudette/mojoportal/wiki/Uploading-mojoPortal-Files) for more details and tips.
+
+### Database Creation and Connection Settings
+
+Your web host will typically provide a web control panel and there will be something there that allows you to create your database and database user. Create your database and user and make note of the database name, the user name and password, and the server name. You'll need this information to set the connection string in Web.config or ideally user.config (See Web.config Guide for more detail about the optional but recommended use of a user.config file). To set your connection string, you will edit the Web.config or user.config file using a text editor like notepad on your local machine, then you will upload it and overwrite the one you uploaded previously (its in the root web folder). Typically you will be using MSSQL/SQLExpress and to set your connection string you want to edit this setting:
