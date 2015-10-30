@@ -24,4 +24,4 @@ Role Based Security
 
 For each page in a mojoPortal web site, you can configure which roles are allowed to view or edit the page.  All users are members of the "Authenticated Users" group which makes it easy to configure a page that anyone who logs in can see but anonymous users cannot see.  For example I could secure the Download page this way and require every user to be logged in before being able to download if I chose to do so.  Instead I want to promote use of mojoPortal so I don't configure it this way and just beg people to register.  To secure the files themselves, I could use the Shared Files module rather than just using links directly to the files.  See the document on the Shared Files module for more information on how it secures files.
 
-You can create additional roles and have very granular control over which roles can view or edit any specific page. See the Roles and Permissions page for more information.
+You can create additional roles and have very granular control over which roles can view or edit any specific page. See the [Roles and Permissions page](/joeaudette/mojoportal/wiki/Roles-and-Permissions) for more information.
