@@ -41,3 +41,8 @@ If you get any errors that say security exception, it probably means your hostin
 ###Signing Into Your New Site
 
 Once setup completes you will be able to sign into your new site using admin@admin.com and the password admin. The next thing you should do is go to the MyAccount page and change the password and change the email address to your own email address. After doing that you should sign out and then sign in again using your real email address and new password. You should also consider your [password encryption options](/joeaudette/mojoportal/wiki/Securing-mojoPortal).
+
+###Additional Help with Installation
+
+* Manual Installation Recipe for IIS 7.x and .NET 4
+* Installing mojoPortal Using the Web Platform Installer
