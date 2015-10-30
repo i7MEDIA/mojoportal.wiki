@@ -8,4 +8,4 @@
 1. After uploading the files make sure the /App_Data and  /Data folders are writable by the web process user (the user that is the identity on the application pool of your site in IIS Web Server).
 1. Visit yoursiteroot/Setup/Default.aspx to complete the installation.
 
-First you need web hosting of some kind, so have a look at our Hosting Requirements and when you are ready, acquire hosting.
+First you need web hosting of some kind, so have a look at our [Hosting Requirement](/joeaudette/mojoportal/wiki/Hosting-Requirements) and when you are ready, acquire hosting.
