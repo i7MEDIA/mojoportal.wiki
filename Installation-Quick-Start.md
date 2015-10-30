@@ -36,4 +36,4 @@ If the setup page indicates problems with file permissions, then you need to loo
 
 ###Security Exception Errors
 
-If you get any errors that say security exception, it probably means your hosting provider is enforcing a Medium Trust security policy. mojoPortal can be configured to work in Medium Trust by following additional steps discussed here.
+If you get any errors that say security exception, it probably means your hosting provider is enforcing a Medium Trust security policy. mojoPortal can be configured to work in Medium Trust by following [additional steps discussed here](/joeaudette/mojoportal/wiki/Medium-Trust-Environments).
