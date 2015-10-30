@@ -44,5 +44,5 @@ Once setup completes you will be able to sign into your new site using admin@adm
 
 ###Additional Help with Installation
 
-* Manual Installation Recipe for IIS 7.x and .NET 4
+* [Manual Installation Recipe for IIS 7.x and .NET 4](/joeaudette/mojoportal/wiki/Manual-installation-on-IIS-7.x-and-.NET-4)
 * Installing mojoPortal Using the Web Platform Installer
