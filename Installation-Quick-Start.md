@@ -9,3 +9,9 @@
 1. Visit yoursiteroot/Setup/Default.aspx to complete the installation.
 
 First you need web hosting of some kind, so have a look at our [Hosting Requirement](/joeaudette/mojoportal/wiki/Hosting-Requirements) and when you are ready, acquire hosting.
+
+[Download](/joeaudette/mojoportal/releases) the release version of mojoPortal to a folder on your local machine, typically you will want mojoportal-x-x-x-x-mssql-net40-deploymentfiles.zip
+
+Extract the contents of the .zip file and you will have a number of files and folders. You can ignore the legacyscripts folder as that is only there for upgrading very old versions of mojoportal, it is not needed for a new installation.
+
+The wwwroot folder corresponds to the root of your web site, upload the contents of the wwwroot folder (not the folder itself) to the web root folder at your hosting provider. See Uploading Files to a Hosted Server for more details and tips.
