@@ -29,6 +29,11 @@ Documentation for other databases can be found [here](/joeaudette/mojoportal/wik
 ###Running mojoPortal Setup
 
 After setting your connection string and uploading the edited file, visit the web page at http://yoursiterootordomainname/Setup/Default.aspx and mojoportal setup will proceed with installing the tables and other database obejcts into your database.
-File Permission Errors
+
+###File Permission Errors
 
 If the setup page indicates problems with file permissions, then you need to look in your hosting control panel for the permission manager or file manager and set the permissions on the /App_Data and /Data folder so that it and all sub folders and files inside it are writable by the web process user (the user that is the identity on your application pool in IIS Web Server). The way this is done varies by hosting providers so if you have trouble you may need to ask your host.
+
+###Security Exception Errors
+
+If you get any errors that say security exception, it probably means your hosting provider is enforcing a Medium Trust security policy. mojoPortal can be configured to work in Medium Trust by following additional steps discussed here.
