@@ -1,10 +1,10 @@
 Create a database and a SQL user and give it dbo permission to the database. Enter the connection string in the web.config then navigate to yoursiteroot/Setup/Default.aspx
 
-Supports Microsoft SQL Server 2005/2008 and SqlAzure
+Supports Microsoft SQL Server 2012 and higher.
 
 It is recommended that you configure your SQL server for Mixed Mode Authentication and use a SQL user rather than a Windows user for your connection string.
 
-The connection string setting is in Web.config (or optionally but recommended in user.config as described in [Web.config Guide](/i7media/mojoportal/wiki/Web.config-Guide))
+The connection string setting is in Web.config (or optionally, but recommended, in user.config as described in [Web.config Guide](/i7media/mojoportal/wiki/Web.config-Guide))
 
 ```xml
 <add key="MSSQLConnectionString" value="server=yourservername;UID=yourdatabaseusername;PWD=yourdatabaseuserpassword;database=yourdatabasename" />
