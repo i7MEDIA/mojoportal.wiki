@@ -1,4 +1,4 @@
-[Using Microsoft SQL Server](/i7media/mojoportal/wiki/Database-Configuration/Microsoft-SQL-Server)
+[Using Microsoft SQL Server](/i7media/mojoportal/wiki/Microsoft-SQL-Server)
 
 [Using MySQL](/i7media/mojoportal/wiki/MySQL)
 
