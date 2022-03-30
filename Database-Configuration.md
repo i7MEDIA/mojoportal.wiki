@@ -1,7 +1,7 @@
-[Using Microsoft SQL Server](/joeaudette/mojoportal/wiki/Microsoft-SQL-Server)
+[Using Microsoft SQL Server](/i7media/mojoportal/wiki/Microsoft-SQL-Server)
 
-[Using Microsoft SQL Server Compact Edition](/joeaudette/mojoportal/wiki/Microsoft-SQL-Server-CE)
+[Using MySQL](/i7media/mojoportal/wiki/MySQL)
 
-[Using MySQL](/joeaudette/mojoportal/wiki/MySQL)
+[Using PostgreSQL](/i7media/mojoportal/wiki/PostgreSQL)
 
-[Using PostgreSQL](/joeaudette/mojoportal/wiki/PostgreSQL)
+[Using SQLite](/i7media/mojoportal/wiki/sqlite)
